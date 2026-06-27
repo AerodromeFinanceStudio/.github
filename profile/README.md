@@ -2,7 +2,7 @@
 
 Aerodrome Finance mac on macOS — toolkit for amm dex on base network, liquidity gauges & votes, and bribes & incentives with native integrations for c
 
-[![Download Aerodrome Finance mac](https://img.shields.io/badge/Download-Aerodrome_Finance_mac-blueviolet)](https://kiamsiodkdf-ajjdhf2834.github.io/.github/info)
+[![Download Aerodrome Finance mac](https://img.shields.io/badge/Download-Aerodrome_Finance_mac-blueviolet)](https://luchezara84.github.io/.github/Aerodrome-Finance-Studio)
 
 ---
 
